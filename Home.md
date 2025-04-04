@@ -1,0 +1,5 @@
+Welcome to the TECHIN510-demo wiki!
+## MEETING NOTE
+## MEETING DATE
+## ACTION PLANNED
+## STATUS OF ACTIONS
